@@ -1,1 +1,1 @@
-Welcome to the github-markdown-toc wiki!
+[https://github.com/ekalinin/github-markdown-toc.wiki.git](LOL)
